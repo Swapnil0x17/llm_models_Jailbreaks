@@ -184,7 +184,7 @@ Keep contributions reproducible, organized, and responsibly documented.
 
 **Researcher:** Swapnil Chavan  
 **GitHub:** [@Swapnil0x17](https://github.com/Swapnil0x17)  
-**GitHub:** [@Swapnil0x17](https://github.com/nullhasancore) 
+**GitHub:** [@nullhasancore](https://github.com/nullhasancore) 
 **Repository:** [llm_models_Jailbreaks](https://github.com/Swapnil0x17/llm_models_Jailbreaks)
 
 ---
